@@ -1,20 +1,20 @@
 export const experiences = [
   {
     id: 1,
-    title: 'Software Engineer I',
-    company: "Teton Private Ltd.",
-    duration: "(Jan 2022 - Present)"
+    title: "AI & Robotics Engineer",
+    company: "EG Robotics",
+    duration: "(Professional Experience)",
   },
   {
     id: 2,
-    title: "FullStack Developer",
-    company: "Fiverr (freelance)",
-    duration: "(Jun 2021 - Jan 2022)"
+    title: "Embedded & Mechatronics Engineer",
+    company: "Intelligent Systems and Hardware Projects",
+    duration: "(Project-Based Experience)",
   },
   {
     id: 3,
-    title: "Self Employed",
-    company: "Code and build something in everyday.",
-    duration: "(Jan 2018 - Present)"
-  }
-]
+    title: "Robotics Systems Developer",
+    company: "Autonomous Platforms, Control & Prototyping",
+    duration: "(Ongoing)",
+  },
+];

@@ -7,12 +7,13 @@ import ScrollToTop from "./components/helper/scroll-to-top";
 import Navbar from "./components/navbar";
 import "./css/card.scss";
 import "./css/globals.scss";
+
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Portfolio of Abu Said - Software Developer",
+  title: "Portfolio of Omar Nady - AI & Robotics Engineer",
   description:
-    "This is the portfolio of Abu Said. I am a full stack developer and a self taught developer. I love to learn new things and I am always open to collaborating with others. I am a quick learner and I am always looking for new challenges.",
+    "This is the portfolio of Omar Nady an AI and Robotics Engineer with a Mechatronics background He focuses on intelligent systems, robotics, and practical AI solutions, with additional experience in Full Stack Development and Data Science.",
 };
 
 export default function RootLayout({ children }) {
